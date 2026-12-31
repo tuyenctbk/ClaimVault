@@ -221,7 +221,7 @@ fun RateAppDialog(
                     colors = ButtonDefaults.buttonColors(containerColor = EmeraldDark),
                     modifier = Modifier.testTag("submit_rating_button")
                 ) {
-                    Text(if (rating == 5) "Rate 5 Stars ⭐" else "Submit Rating")
+                    Text(if (rating > 0) "Rate on Google Play" else "Submit Rating")
                 }
             }
         },

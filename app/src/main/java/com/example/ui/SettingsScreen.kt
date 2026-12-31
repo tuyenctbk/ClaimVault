@@ -408,7 +408,7 @@ fun SettingsScreen(
                         ) {
                             Icon(Icons.Default.Star, contentDescription = null, modifier = Modifier.size(18.dp))
                             Spacer(modifier = Modifier.width(6.dp))
-                            Text("Rate 5 Stars".localize(appLanguage), fontWeight = FontWeight.Bold)
+                            Text("Rate this app".localize(appLanguage), fontWeight = FontWeight.Bold)
                         }
 
                         OutlinedButton(

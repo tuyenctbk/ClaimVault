@@ -49,7 +49,7 @@ object LocalizationMap {
         "Light" to "Sáng",
         "Dark" to "Tối",
         "COMMUNITY & FEEDBACK" to "CỘNG ĐỒNG & PHẢN HỒI",
-        "Rate 5 Stars" to "Đánh giá 5 sao",
+        "Rate this app" to "Đánh giá ứng dụng",
         "Share App" to "Chia sẻ ứng dụng",
         "Stored 100% Locally On Your Device" to "Lưu trữ 100% cục bộ trên thiết bị của bạn",
         "ClaimVault operates with zero server overhead, zero mandatory accounts, zero ads, and zero cloud tracking. Integrated with Firebase Free Tier analytics & remote configuration helpers." to "ClaimVault hoạt động với không chi phí máy chủ, không yêu cầu tài khoản, không quảng cáo và không theo dõi đám mây. Tích hợp với phân tích Firebase Free Tier & hỗ trợ cấu hình từ xa.",
